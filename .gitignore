@@ -1,0 +1,5 @@
+venv/
+.withings_tokens.json
+__pycache__/
+*.pyc
+.env
